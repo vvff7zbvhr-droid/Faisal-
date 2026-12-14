@@ -1,0 +1,11 @@
+
+{
+  "name": "أوصاف - حجز طلعات الخيل",
+  "short_name": "أوصاف",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FFF8F4",
+  "theme_color": "#311908",
+  "lang": "ar",
+  "dir": "rtl"
+}
