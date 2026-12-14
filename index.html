@@ -45,6 +45,13 @@
     [hidden] { display: none !important; }
   </style>
 </head>
+  <script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js");
+  });
+}
+</script>
 <body class="bg-light-surface-container-low text-light-on-surface font-body antialiased">
 
   <div class="min-h-screen max-w-md mx-auto bg-light-surface flex flex-col relative shadow-lg border-x border-light-outline-variant/40">
